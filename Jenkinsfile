@@ -1,8 +1,8 @@
 pipeline {
     agent any
     stages {
-        stage('Prod') {
-            steps { echo '🚀 Déploiement en PRODUCTION' }
+        stage('Staging') {
+            steps { echo '🧪 Déploiement en STAGING / RECETTE' }
         }
     }
 }
